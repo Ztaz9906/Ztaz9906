@@ -50,21 +50,6 @@ architecture, real-time products, and reliable user experiences.
 
 </div>
 
-## GitHub Activity
-
-<div align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=Ztaz9906&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github"
-    alt="Enrique's GitHub statistics"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ztaz9906&layout=compact&hide_border=true&theme=github_dark"
-    alt="Most used languages"
-  />
-</div>
-
 ---
 
 <div align="center">
